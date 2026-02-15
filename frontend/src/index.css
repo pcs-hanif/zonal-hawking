@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #576779;
+  --color-primary-dark: #404b5a;
+  --color-background-light: #f7f7f7;
+  --color-background-dark: #17191b;
+  --color-surface-light: #ffffff;
+  --color-surface-dark: #23262a;
+
+  --font-display: "Inter", sans-serif;
+}
+
+@layer utilities {
+    .thin-border {
+        border-width: 1px;
+    }
+}
+
+input:focus {
+    box-shadow: none !important;
+    border-color: var(--color-primary) !important;
+    outline: none !important;
+}
+
+body {
+    min-height: max(884px, 100dvh);
+}
